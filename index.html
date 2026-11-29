@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="수학교육과 진학을 꿈꾸는 고등학생의 수학·교육 포트폴리오">
+  <title>효주`s 포트폴리오</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 이동</a>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="brand" href="#about">효주`s 포트폴리오</a>
+      <button id="account" type="button">로그인</button>
+      <nav aria-label="포트폴리오">
+        <a href="#about">소개</a><a href="#concept">개념 노트</a><a href="#career">진로·학습지</a><a href="#reading">독서 기록</a><a href="#project">프로젝트</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="page"></div>
+    <p id="status" class="sr-only" role="status"></p>
+  </main>
+  <footer>양효주 · 수학교육 포트폴리오</footer>
+  <dialog id="modal" aria-labelledby="modal-title">
+    <div class="dialog-top"><h2 id="modal-title"></h2><button id="close" type="button" aria-label="닫기">×</button></div>
+    <div id="modal-body"></div>
+  </dialog>
+</body>
+</html>
